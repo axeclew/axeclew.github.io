@@ -18,14 +18,15 @@
     a { color: inherit; text-underline-offset: 3px; }
     a:hover { color: #777; }
     footer { margin-top: 40px; color: #555550; font: 15px/1.7 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
-    .cats { display: flex; justify-content: space-between; margin-top: 48px; }
-    .cats > * { height: 160px; width: auto; }
+    .gifs { display: flex; justify-content: space-between; align-items: center; margin-top: 48px; }
+    .gifs img { width: 30%; max-width: 160px; height: auto; }
+    .gifs img:last-child { width: 36%; max-width: 206px; }
     @media (max-width: 540px) {
-      .cats { justify-content: center; }
-      .cats > * { height: 180px; }
-      .cats > :not(:last-child) { display: none; }
+      .gifs { justify-content: center; }
+      .gifs img:not(:last-child) { display: none; }
+      .gifs img:last-child { width: 100%; }
     }
-    @media (prefers-reduced-motion: reduce) { .cats { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .gifs { display: none; } }
     section { display: none; padding: 80px 0; }
     section:target { display: block; }
     main:not(:has(section:target)) #home { display: block; }
@@ -55,12 +56,12 @@
       <p>graduating in may 2029</p>
       <footer>
         <nav><a href="https://github.com/axeclew">github</a> · <a href="#projects">projects</a> · <a href="#contact">contact</a></nav>
-        <a href="https://github.com/playnmaker123/UH-HFB-Hackathon">SmartPack</a> | <a href="mailto:rishiken70@gmail.com">rishiken70@gmail.com</a>
+        <a href="mailto:rishiken70@gmail.com">rishiken70@gmail.com</a>
       </footer>
-      <div class="cats" aria-hidden="true">
-        <video autoplay muted loop playsinline src="https://www.eliamudani.me/cat-1.webm"></video>
-        <img alt="" src="https://www.eliamudani.me/cat-2.gif">
-        <img alt="" src="https://www.eliamudani.me/cat-3.gif">
+      <div class="gifs" aria-hidden="true">
+        <img alt="" src="https://media.tenor.com/o7_4CFpc7KYAAAAj/eth-ethereum.gif">
+        <img alt="" src="https://media.tenor.com/9qeinWp8jhcAAAAj/vr-virtual-reality.gif">
+        <img alt="" src="https://media1.tenor.com/m/hcUjAksyfTcAAAAd/small-missile-small-missile-turret-luna.gif">
       </div>
     </section>
   </main>
