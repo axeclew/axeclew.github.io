@@ -1,118 +1,68 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Rishi Kenchannavar</title>
+  <meta name="description" content="Rishi Kenchannavar’s projects, GitHub, and contact information.">
   <style>
-    
-    :root {
-      --bg-color: #ffffff;
-      --text-color: #000000;
-      --link-color: #0000ee;
-      --line-color: #cccccc;
-    }
-
-    body.dark-mode {
-      --bg-color: #121212;
-      --text-color: #eaeaea;
-      --link-color: #6ea8fe;
-      --line-color: #333333;
-    }
-
-    
     body {
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      transition: background-color 0.2s, color 0.2s;
+      margin: 0;
+      background: white;
+      color: #0c0c0c;
+      font: 16px/1.75 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
     }
-
-    a {
-      color: var(--link-color);
+    main { max-width: 572px; padding: 0 24px; margin: auto; }
+    h1, p { font: inherit; margin: 0 0 24px; }
+    a { color: inherit; text-underline-offset: 3px; }
+    a:hover { color: #777; }
+    footer { margin-top: 40px; color: #555550; font: 15px/1.7 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+    .cats { display: flex; justify-content: space-between; margin-top: 48px; }
+    .cats > * { height: 160px; width: auto; }
+    @media (max-width: 540px) {
+      .cats { justify-content: center; }
+      .cats > * { height: 180px; }
+      .cats > :not(:last-child) { display: none; }
     }
-
-    hr {
-      border: 0;
-      border-top: 1px solid var(--line-color);
-    }
-
-    
-   
-     #theme-toggle {
-  position: fixed;
-  top: 16px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  cursor: pointer;
-  background: #f0f0f0;
-  color: #333333;
-  border: none;
-  border-radius: 50%;
-  font-size: 21px;
-  transition: background 0.2s;
-}
-
-#theme-toggle:hover {
-  background: #dddddd;
-}
-
-body.dark-mode #theme-toggle {
-  background: #292929;
-  color: #ffffff;
-}
-    }
+    @media (prefers-reduced-motion: reduce) { .cats { display: none; } }
+    section { display: none; padding: 80px 0; }
+    section:target { display: block; }
+    main:not(:has(section:target)) #home { display: block; }
   </style>
 </head>
 <body>
+  <main>
+    <section id="projects" tabindex="-1">
+      <h1>projects</h1>
+      <p>at the UH HFB hackathon, three teammates and i built a tool for people packing food boxes.</p>
+      <p><a href="https://github.com/playnmaker123/UH-HFB-Hackathon">SmartPack</a> uses computer vision to count items as a box is packed. it starts with a view of the empty table, waits for a box to settle, then tracks the count until it holds steady. when the box leaves the table, SmartPack saves the count and gets ready for the next station.</p>
+      <footer><a href="#home">← home</a></footer>
+    </section>
 
-  
- <button id="theme-toggle" aria-label="Toggle theme">☼</button>
+    <section id="contact" tabindex="-1">
+      <h1>contact</h1>
+      <p>email me at <a href="mailto:rishiken70@gmail.com">rishiken70@gmail.com</a>.</p>
+      <p>find me on github at <a href="https://github.com/axeclew">@axeclew</a>.</p>
+      <footer><a href="#home">← home</a></footer>
+    </section>
 
-  
-  <h1>info</h1>
-  <p>sophomore @ clements highschool | Expected graduation - May 2029</p>
-  <p>contact info - rishiken70@gmail.com</p>
-    <p><a href="https://github.com/axeclew">https://github.com/axeclew</a></p>
-  <hr>
-  <h2>About me</h2>
-  <p>I like working on hard problems</p>
-  <hr>
-  <h2>Projects</h2>
-  <p><a href="https://github.com/playnmaker123/UH-HFB-Hackathon">https://github.com/playnmaker123/UH-HFB-Hackathon</a></p>
-  <p>SmartPack - SmartPack was a project me and a team of 3 others built during our time at the UH HFB Hackathon. <br />
-    SmartPack is a passive computer-vision inspector for food box packing stations. It first learns an empty-table reference,<br />
-  waits for a box to enter and settle, stabilizes the visible item count, then records that count when the box is removed. It<br />
-  loads the next station model and repeats the process
-  
-</p>
-  <hr>
-  <h3>Skills & Interests</h3>
-  <p>Interests: software engineering, art, biology, material science</p>
-  <p>Skills: JUDE (JMOL User design environment) </p>
-  
-  <script>
-    const toggleBtn = document.getElementById('theme-toggle');
-const body = document.body;
-
-if (localStorage.getItem('theme') === 'dark') {
-  body.classList.add('dark-mode');
-  toggleBtn.textContent = '☾';
-}
-
-toggleBtn.addEventListener('click', () => {
-  body.classList.toggle('dark-mode');
-
-  const isDark = body.classList.contains('dark-mode');
-
-  toggleBtn.textContent = isDark ? '☾' : '☼';
-
-  localStorage.setItem('theme', isDark ? 'dark' : 'light');
-});
-  </script>
+    <section id="home" tabindex="-1">
+      <h1>Rishi Kenchannavar,</h1>
+      <p><em>“I like working on hard problems”</em></p>
+      <p>i’m a sophomore at clements high school. i’m interested in software engineering, art, biology, and materials science. i also work with JUDE.</p>
+      <p>at the UH HFB hackathon, my teammates and i built <a href="#projects">SmartPack</a>. we wanted to see if a camera could count the items in a food box without asking the person packing it to stop and scan each one.</p>
+      <p>graduating in may 2029</p>
+      <footer>
+        <nav><a href="https://github.com/axeclew">github</a> · <a href="#projects">projects</a> · <a href="#contact">contact</a></nav>
+        <a href="https://github.com/playnmaker123/UH-HFB-Hackathon">SmartPack</a> | <a href="mailto:rishiken70@gmail.com">rishiken70@gmail.com</a>
+      </footer>
+      <div class="cats" aria-hidden="true">
+        <video autoplay muted loop playsinline src="https://www.eliamudani.me/cat-1.webm"></video>
+        <img alt="" src="https://www.eliamudani.me/cat-2.gif">
+        <img alt="" src="https://www.eliamudani.me/cat-3.gif">
+      </div>
+    </section>
+  </main>
 </body>
 </html>
