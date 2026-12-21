@@ -18,14 +18,8 @@
     a { color: inherit; text-underline-offset: 3px; }
     a:hover { color: #777; }
     footer { margin-top: 40px; color: #555550; font: 15px/1.7 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
-    .gifs { display: flex; justify-content: space-between; align-items: center; margin-top: 48px; }
-    .gifs img { width: 30%; max-width: 160px; height: auto; }
-    .gifs img:last-child { width: 36%; max-width: 206px; }
-    @media (max-width: 540px) {
-      .gifs { justify-content: center; }
-      .gifs img:not(:last-child) { display: none; }
-      .gifs img:last-child { width: 100%; }
-    }
+    .gifs { display: flex; justify-content: center; margin-top: 48px; }
+    .gifs img { width: 100%; max-width: 206px; height: auto; }
     @media (prefers-reduced-motion: reduce) { .gifs { display: none; } }
     section { display: none; padding: 80px 0; }
     section:target { display: block; }
@@ -59,8 +53,6 @@
         <a href="mailto:rishiken70@gmail.com">rishiken70@gmail.com</a>
       </footer>
       <div class="gifs" aria-hidden="true">
-        <img alt="" src="https://media.tenor.com/o7_4CFpc7KYAAAAj/eth-ethereum.gif">
-        <img alt="" src="https://media.tenor.com/9qeinWp8jhcAAAAj/vr-virtual-reality.gif">
         <img alt="" src="https://media1.tenor.com/m/hcUjAksyfTcAAAAd/small-missile-small-missile-turret-luna.gif">
       </div>
     </section>
